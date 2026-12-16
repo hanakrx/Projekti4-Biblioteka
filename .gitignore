@@ -1,0 +1,11 @@
+# Skedaret e kompajluar
+*.o
+*.exe
+*.out
+biblioteka
+
+# Skedaret e IDE-ve
+.vscode/
+.idea/
+*.layout
+*.depend
