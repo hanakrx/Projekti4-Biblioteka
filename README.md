@@ -12,17 +12,17 @@ Një aplikacion i thjeshtë konsole në C++ për menaxhimin e librave, anëtarë
 ## Struktura e projektit
 | Skedari | Përshkrimi | Përgjegjës |
 |---|---|---|
-| `main.cpp` | Menuja kryesore | Anëtari 1 |
-| `Book.h` | Librat | Anëtari 2 |
-| `Member.h` | Anëtarët | Anëtari 3 |
-| `Loan.h` | Huazimi dhe kthimi | Anëtari 4 |
+| `main.cpp` | Menuja kryesore | Hana Krasniqi |
+| `Book.h` | Librat | Leuarta Vokshi |
+| `Member.h` | Anëtarët | Albiona Muriqi |
+| `Loan.h` | Huazimi dhe kthimi | Aurela Nikqi |
 
 ## Si të nisni projektin lokal
 Kërkohet një kompajler C++ (p.sh. g++).
 
 ```bash
-git clone <linku-i-repository-t>
-cd <emri-i-repository-t>
+git clone https://github.com/hanakrx/Projekti4-Biblioteka.git
+cd Projekti4-Biblioteka
 g++ main.cpp -o biblioteka
 biblioteka
 ```
@@ -36,7 +36,7 @@ biblioteka
 6. Një anëtar tjetër e rishikon (code review) dhe e bën merge
 
 ## Anëtarët e ekipit
-- Anëtari 1 – 
-- Anëtari 2 – 
-- Anëtari 3 – 
-- Anëtari 4 – 
+- Hana Krasniqi  
+- Leuarta Vokshi  
+- Albiona Muriqi  
+- Aurela Nikqi 
