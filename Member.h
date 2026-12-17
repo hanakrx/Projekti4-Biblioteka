@@ -11,6 +11,8 @@ using namespace std;
 struct Anetar {
     int id;
     string emri;
+    string email;
+
 };
 
 // Regjistron nje anetar te ri
@@ -19,6 +21,8 @@ void shtoAnetar(vector<Anetar>& anetaret) {
     a.id = anetaret.size() + 1;
     cout << "Emri: ";
     getline(cin, a.emri);
+    cout << "Email: ";
+    getline(cin, a.email);
     anetaret.push_back(a);
     cout << "Anetari u shtua.\n";
 }
@@ -30,7 +34,7 @@ void listoAnetaret(vector<Anetar>& anetaret) {
         return;
     }
     for (int i = 0; i < anetaret.size(); i++) {
-        cout << anetaret[i].id << ". " << anetaret[i].emri << "\n";
+        cout << anetaret[i].id << ". " << anetaret[i].emri << " (" << anetaret[i].email << ")\n";
     }
 }
 
@@ -42,6 +46,5 @@ int gjejAnetarin(vector<Anetar>& anetaret, int id) {
     return -1;
 }
 
-// TODO (Anetari 3): shto email per cdo anetar
 
 #endif
