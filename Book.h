@@ -1,4 +1,4 @@
-// Book.h - Anetari 2 (branch: feature/books)
+// Book.h - Leuarta Vokshi (branch: feature/books)
 // Librat: si ruhet nje liber dhe funksionet per librat.
 #ifndef BOOK_H
 #define BOOK_H
