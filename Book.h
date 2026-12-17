@@ -49,6 +49,19 @@ int gjejLibrin(vector<Liber>& librat, int id) {
     return -1;
 }
 
-// TODO (Anetari 2): shto funksionin kerkoLiber() qe kerkon sipas titullit
+// Kerkon libra sipas nje fjale ne titull
+void kerkoLiber(vector<Liber>& librat) {
+    string fjala;
+    cout << "Fjala per kerkim: ";
+    getline(cin, fjala);
+    bool uGjet = false;
+    for (int i = 0; i < librat.size(); i++) {
+        if (librat[i].titulli.find(fjala) != string::npos) {
+            cout << librat[i].id << ". " << librat[i].titulli << " - " << librat[i].autori << "\n";
+            uGjet = true;
+        }
+    }
+    if (!uGjet) cout << "Nuk u gjet asnje liber.\n";
+}
 
 #endif
