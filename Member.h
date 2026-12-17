@@ -1,4 +1,4 @@
-// Member.h - Anetari 3 (branch: feature/members)
+// Member.h - Albiona Muriqi (branch: feature/members)
 // Anetaret e bibliotekes: si ruhet nje anetar dhe funksionet per ta.
 #ifndef MEMBER_H
 #define MEMBER_H
