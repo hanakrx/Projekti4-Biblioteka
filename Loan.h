@@ -44,6 +44,19 @@ void ktheLiber(vector<Liber>& librat) {
     }
 }
 
-// TODO (Anetari 4): shto funksionin listoHuazimet() qe shfaq librat e huazuar
+// Shfaq te gjithe librat e huazuar dhe kush i ka
+void listoHuazimet(vector<Liber>& librat, vector<Anetar>& anetaret) {
+    bool kaHuazime = false;
+    for (int i = 0; i < librat.size(); i++) {
+        if (librat[i].huazuarNga != 0) {
+            int a = gjejAnetarin(anetaret, librat[i].huazuarNga);
+            cout << librat[i].titulli << " -> ";
+            if (a != -1) cout << anetaret[a].emri << "\n";
+            else cout << "?\n";
+            kaHuazime = true;
+        }
+    }
+    if (!kaHuazime) cout << "Nuk ka huazime aktive.\n";
+}
 
 #endif
