@@ -1,4 +1,4 @@
-// main.cpp - Anetari 1 (branch: feature/menu)
+// main.cpp - Hana (branch: feature/menu)
 // Menuja kryesore e programit.
 #include "Book.h"
 #include "Member.h"
