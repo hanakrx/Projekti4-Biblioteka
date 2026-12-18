@@ -17,6 +17,8 @@ int main() {
         cout << "4. Listo anetaret\n";
         cout << "5. Huazo liber\n";
         cout << "6. Kthe liber\n";
+        cout << "7. Kerko liber\n";
+        cout << "8. Listo huazimet\n";
         cout << "0. Dil\n";
         cout << "Zgjedhja: ";
 
@@ -35,6 +37,8 @@ int main() {
         else if (zgjedhja == 4) listoAnetaret(anetaret);
         else if (zgjedhja == 5) huazoLiber(librat, anetaret);
         else if (zgjedhja == 6) ktheLiber(librat);
+        else if (zgjedhja == 7) kerkoLiber(librat);
+        else if (zgjedhja == 8) listoHuazimet(librat, anetaret);
         else if (zgjedhja == 0) {
             cout << "Mirupafshim!\n";
             break;
@@ -43,5 +47,3 @@ int main() {
     }
     return 0;
 }
-
-// TODO (Anetari 1): shto opsionin "Kerko liber" ne menu kur Anetari 2 ta kete gati funksionin
