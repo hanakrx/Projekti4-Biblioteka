@@ -1,4 +1,4 @@
-// Loan.h - Anetari 4 (branch: feature/loans)
+// Loan.h - Aurela  (branch: feature/loans)
 // Huazimi dhe kthimi i librave.
 #ifndef LOAN_H
 #define LOAN_H
